@@ -424,9 +424,6 @@
 	if(locked && !issilicon(user))
 		to_chat(user, span_warning("The controls are locked!"))
 		return
-	if(!powernet)
-		to_chat(user, span_warning("\The [src] needs to be powered by a wire!"))
-		return
 
 	if(active)
 		user.visible_message(span_notice("[user] turned \the [src] off."), \
