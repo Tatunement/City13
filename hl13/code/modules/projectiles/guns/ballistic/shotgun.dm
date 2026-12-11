@@ -28,3 +28,22 @@
 	weapon_weight = WEAPON_HEAVY
 
 	pb_knockback = 2
+
+/obj/item/gun/ballistic/rifle/boltaction/hl13/slamfire
+	name = "Improvised pipe shotgun"
+	desc = "A crude improvised slamfire shotgun made from a pipe and some scrap metal"
+	icon_state = "pipe_shotgun"
+	inhand_icon_state = "slam"
+	inhand_x_dimension = 64
+	inhand_y_dimension = 64
+	icon = 'hl13/icons/obj/weapons/guns/ballistic.dmi'
+	lefthand_file = 'hl13/icons/mob/inhands/weapons/64x_guns_left.dmi'
+	righthand_file = 'hl13/icons/mob/inhands/weapons/64x_guns_right.dmi'
+	mag_type = /obj/item/ammo_box/magazine/internal/shot/hl13/slamfire
+	bolt_wording = "pump"
+	cartridge_wording = "shell"
+	initial_caliber = CALIBER_SHOTGUN
+	can_modify_ammo = TRUE
+	rack_sound = 'hl13/sound/weapons/gun/SPAS12/shotgun_cock.ogg'
+	load_sound = 'hl13/sound/weapons/gun/SPAS12/shotgun_reload1.ogg'
+	fire_sound = 'hl13/sound/weapons/gun/SPAS12/shotgun_fire7.ogg'

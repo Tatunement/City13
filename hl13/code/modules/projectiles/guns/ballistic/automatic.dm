@@ -27,6 +27,20 @@
 	. = ..()
 	AddComponent(/datum/component/automatic_fire, 0.15 SECONDS)
 
+/obj/item/gun/ballistic/automatic/hl13/ar2/iar2
+	name = "Improvised Pulse Rifle"
+	desc = "An improvised fire arm designed to chamber and fire pulse rounds. Honestly, you don't really feel safe holding this thing."
+	icon_state = "scrap_ar2"
+	inhand_icon_state = "scrap_ar2"
+	recoil = 1
+	randomspread = 30
+	can_misfire = TRUE
+
+
+/obj/item/gun/ballistic/automatic/hl13/ar2/Initialize(mapload)
+	. = ..()
+	AddComponent(/datum/component/automatic_fire, 0.2 SECONDS)
+
 
 /obj/item/gun/ballistic/automatic/hl13/mp7
 	name = "MP7"
@@ -71,7 +85,6 @@
 	mag_type = /obj/item/ammo_box/magazine/hl13/hl9mm/luty
 	recoil = 1
 	randomspread = 30
-	misfire_probability = 20
 
 /obj/item/gun/ballistic/automatic/hl13/mp7/luty/Initialize(mapload)
 	. = ..()
