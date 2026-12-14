@@ -4,11 +4,15 @@
 	icon_state = "improvised-lathe"
 	density = TRUE
 	active_power_usage = 0
-	var/list/constructable_items = list(
-		/obj/item/gun/ballistic/automatic/hl13/mp7/luty/no_mag,
-		/obj/item/gun/ballistic/automatic/hl13/usp/zip/no_mag,)
 	var/selected_item = 1
-	var/list/recipes = list(/datum/design/hl13/luty,/datum/design/hl13/zipgun)
+	var/list/recipes = list(
+		/datum/design/hl13/luty,
+		/datum/design/hl13/zipgun,
+		/datum/design/hl13/pipe_shotgun,
+		/datum/design/hl13/iar2,
+		/datum/design/hl13/pipe,
+		/datum/design/hl13/pipe_hatchet,
+		/datum/design/hl13/pipe_shiv)
 	var/datum/looping_sound/hl13/lathe/latheloop
 	var/busy = FALSE
 

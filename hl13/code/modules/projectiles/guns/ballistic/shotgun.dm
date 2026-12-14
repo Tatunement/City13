@@ -47,3 +47,6 @@
 	rack_sound = 'hl13/sound/weapons/gun/SPAS12/shotgun_cock.ogg'
 	load_sound = 'hl13/sound/weapons/gun/SPAS12/shotgun_reload1.ogg'
 	fire_sound = 'hl13/sound/weapons/gun/SPAS12/shotgun_fire7.ogg'
+
+/obj/item/gun/ballistic/rifle/boltaction/hl13/slamfire/no_mag
+	spawnwithmagazine = FALSE

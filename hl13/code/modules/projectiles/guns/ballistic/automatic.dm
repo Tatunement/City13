@@ -42,6 +42,9 @@
 	AddComponent(/datum/component/automatic_fire, 0.2 SECONDS)
 
 
+/obj/item/gun/ballistic/automatic/hl13/ar2/iar2/no_mag
+	spawnwithmagazine = FALSE
+
 /obj/item/gun/ballistic/automatic/hl13/mp7
 	name = "MP7"
 	desc = ""
