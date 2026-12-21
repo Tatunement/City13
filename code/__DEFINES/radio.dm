@@ -73,6 +73,15 @@
 #define FREQ_MEDICAL 1355 // Medical comms frequency, soft blue
 #define FREQ_ENGINEERING 1357 // Engineering comms frequency, orange
 #define FREQ_SECURITY 1359 // Security comms frequency, red
+//HL13 start
+#define FREQ_CIVIL_PROTECTION 1369 // Civil Protection comms frequency, pale blue
+//HL13 end
+
+//HL13 start
+#define RADIO_CHANNEL_CIVIL_PROTECTION "Civil Protection"
+#define RADIO_KEY_CIVIL_PROTECTION "l"
+#define RADIO_TOKEN_CIVIL_PROTECTION ":l"
+//HL13 end
 
 #define FREQ_HOLOGRID_SOLUTION 1433
 #define FREQ_STATUS_DISPLAYS 1435

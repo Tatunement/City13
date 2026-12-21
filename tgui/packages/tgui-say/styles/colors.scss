@@ -29,6 +29,7 @@ $security: #dd3535;
 $syndicate: #8f4a4b;
 $service: #6ca729;
 $supply: #b88646;
+$civilprotection: #4f829b;
 
 $_channel_map: (
   'say': $say,
@@ -48,6 +49,7 @@ $_channel_map: (
   'syndicate': $syndicate,
   'service': $service,
   'supply': $supply,
+  'civilprotection':$civilprotection,
 );
 
 $channel_keys: map.keys($_channel_map) !default;

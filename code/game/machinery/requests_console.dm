@@ -364,6 +364,8 @@ GLOBAL_LIST_EMPTY(req_console_ckey_departments)
 				radio_freq = FREQ_COMMAND
 			if("medbay")
 				radio_freq = FREQ_MEDICAL
+			if("civilprotection")
+				radio_freq = FREQ_CIVIL_PROTECTION
 			if("science")
 				radio_freq = FREQ_SCIENCE
 			if("engineering")

@@ -120,3 +120,8 @@
 /obj/machinery/telecomms/server/presets/common/birdstation/Initialize(mapload)
 	. = ..()
 	freq_listening = list()
+
+/obj/machinery/telecomms/server/presets/civil_prot
+	id = "Civil Protection Server"
+	freq_listening = list(FREQ_CIVIL_PROTECTION)
+	autolinkers = list("civilprotection")

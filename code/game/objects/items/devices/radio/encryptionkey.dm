@@ -126,7 +126,7 @@
 /obj/item/encryptionkey/heads/hos
 	name = "\proper the head of security's encryption key"
 	icon_state = "cypherkey_security"
-	channels = list(RADIO_CHANNEL_SECURITY = 1, RADIO_CHANNEL_COMMAND = 1)
+	channels = list(RADIO_CHANNEL_SECURITY = 1, RADIO_CHANNEL_COMMAND = 1, RADIO_CHANNEL_CIVIL_PROTECTION = 1)
 	greyscale_config = /datum/greyscale_config/encryptionkey_security
 	greyscale_colors = "#280b1a#820a16"
 

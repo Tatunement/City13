@@ -52,8 +52,8 @@
 /obj/machinery/telecomms/bus/preset_one
 	id = "Bus 1"
 	network = "tcommsat"
-	freq_listening = list(FREQ_SCIENCE, FREQ_MEDICAL)
-	autolinkers = list("processor1", "science", "medical")
+	freq_listening = list(FREQ_SCIENCE, FREQ_MEDICAL,FREQ_CIVIL_PROTECTION)
+	autolinkers = list("processor1", "civilprotection", "medical")
 
 /obj/machinery/telecomms/bus/preset_two
 	id = "Bus 2"
@@ -64,8 +64,8 @@
 /obj/machinery/telecomms/bus/preset_three
 	id = "Bus 3"
 	network = "tcommsat"
-	freq_listening = list(FREQ_SECURITY, FREQ_COMMAND)
-	autolinkers = list("processor3", "security", "command")
+	freq_listening = list(FREQ_CIVIL_PROTECTION, FREQ_COMMAND)
+	autolinkers = list("processor3", "command")
 
 /obj/machinery/telecomms/bus/preset_four
 	id = "Bus 4"

@@ -96,6 +96,9 @@ GLOBAL_LIST_EMPTY(announcement_systems)
 		return
 
 	broadcast("Officer [officer.real_name] has been assigned to [department].", list(RADIO_CHANNEL_SECURITY))
+	//HL13 start
+	broadcast("Officer [officer.real_name] has been assigned to [department].", list(RADIO_CHANNEL_CIVIL_PROTECTION))
+	//HL13 end
 
 /// Sends a message to the appropriate channels.
 /obj/machinery/announcement_system/proc/broadcast(message, list/channels)
