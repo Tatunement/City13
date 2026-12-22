@@ -10,12 +10,12 @@
 #define RADIO_TOKEN_SECURITY ":s"
 
 #define RADIO_CHANNEL_ENGINEERING "Engineering"
-#define RADIO_KEY_ENGINEERING "e"
-#define RADIO_TOKEN_ENGINEERING ":e"
+#define RADIO_KEY_ENGINEERING ""
+#define RADIO_TOKEN_ENGINEERING "" //overiden by engi core
 
 #define RADIO_CHANNEL_COMMAND "Command"
-#define RADIO_KEY_COMMAND "c"
-#define RADIO_TOKEN_COMMAND ":c"
+#define RADIO_KEY_COMMAND "" //overiden by civil prot
+#define RADIO_TOKEN_COMMAND ""
 
 #define RADIO_CHANNEL_SCIENCE "Science"
 #define RADIO_KEY_SCIENCE "n"
@@ -75,12 +75,17 @@
 #define FREQ_SECURITY 1359 // Security comms frequency, red
 //HL13 start
 #define FREQ_CIVIL_PROTECTION 1369 // Civil Protection comms frequency, pale blue
+#define FREQ_ENGINEER_CORE 1373
 //HL13 end
 
 //HL13 start
 #define RADIO_CHANNEL_CIVIL_PROTECTION "Civil Protection"
-#define RADIO_KEY_CIVIL_PROTECTION "l"
-#define RADIO_TOKEN_CIVIL_PROTECTION ":l"
+#define RADIO_KEY_CIVIL_PROTECTION "c"
+#define RADIO_TOKEN_CIVIL_PROTECTION ":c"
+
+#define RADIO_CHANNEL_ENGINEER_CORE "Engineer Core"
+#define RADIO_KEY_ENGINEER_CORE "e"
+#define RADIO_TOKEN_ENGINEER_CORE ":e"
 //HL13 end
 
 #define FREQ_HOLOGRID_SOLUTION 1433

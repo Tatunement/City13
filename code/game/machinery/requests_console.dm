@@ -366,6 +366,8 @@ GLOBAL_LIST_EMPTY(req_console_ckey_departments)
 				radio_freq = FREQ_MEDICAL
 			if("civilprotection")
 				radio_freq = FREQ_CIVIL_PROTECTION
+			if("engicore")
+				radio_freq = FREQ_ENGINEER_CORE
 			if("science")
 				radio_freq = FREQ_SCIENCE
 			if("engineering")

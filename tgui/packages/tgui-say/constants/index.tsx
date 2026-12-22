@@ -30,17 +30,13 @@ export const RADIO_PREFIXES = {
     id: 'binary',
     label: '0101',
   },
-  ':l ': {
+  ':c ': {
     id: 'civilprotection',
     label: 'CP',
   },
-  ':c ': {
-    id: 'command',
-    label: 'Cmd',
-  },
   ':e ': {
-    id: 'engi',
-    label: 'Engi',
+    id: 'engicore',
+    label: 'EngiC',
   },
   ':m ': {
     id: 'medical',

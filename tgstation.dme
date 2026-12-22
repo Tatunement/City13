@@ -5225,6 +5225,7 @@
 #include "hl13\code\game\objects\effects\contraband.dm"
 #include "hl13\code\game\objects\items\grub.dm"
 #include "hl13\code\game\objects\items\circuitboards\computer_circuitboards.dm"
+#include "hl13\code\game\objects\items\devices\radio\encryptionkey.dm"
 #include "hl13\code\game\objects\items\devices\radio\headset.dm"
 #include "hl13\code\game\objects\items\grenade\extractor.dm"
 #include "hl13\code\game\objects\items\melee\baton.dm"
