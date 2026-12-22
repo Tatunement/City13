@@ -132,9 +132,19 @@ export const RADIO_CHANNELS = [
     color: '#d65d95',
   },
   {
+    name: 'Civil Protection',
+    freq: 1369,
+    color: '#4f829b',
+  },
+  {
+    name: 'Engineer Core',
+    freq: 1371,
+    color: '#ffa600',
+  },
+  {
     name: 'Common',
     freq: 1459,
-    color: '#1ecc43',
+    color: '#1ea9cc',
   },
 ];
 

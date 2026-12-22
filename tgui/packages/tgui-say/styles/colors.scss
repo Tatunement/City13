@@ -10,7 +10,7 @@ $lightHover: #eaeaea;
 ////////////////////////////////////////////////
 // Normal chat colors
 $say: #a4bad6;
-$radio: #1ecc43;
+$radio: #1ea9cc;
 $me: #5975da;
 $ooc: #cca300;
 
@@ -29,6 +29,8 @@ $security: #dd3535;
 $syndicate: #8f4a4b;
 $service: #6ca729;
 $supply: #b88646;
+$civilprotection: #4f829b;
+$engicore:#ffa600;
 
 $_channel_map: (
   'say': $say,
@@ -48,6 +50,8 @@ $_channel_map: (
   'syndicate': $syndicate,
   'service': $service,
   'supply': $supply,
+  'civilprotection':$civilprotection,
+  'engicore': $engicore,
 );
 
 $channel_keys: map.keys($_channel_map) !default;

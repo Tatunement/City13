@@ -43,6 +43,8 @@ em						{font-style: normal;	font-weight: bold;}
 .radio					{color: #008000;}
 .sciradio				{color: #993399;}
 .comradio				{color: #948f02;}
+.civradio				{color:#4f829b}
+.engcradio				{color:#ff9100}
 .secradio				{color: #a30000;}
 .medradio				{color: #337296;}
 .engradio				{color: #fb5613;}

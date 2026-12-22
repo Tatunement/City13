@@ -50,7 +50,7 @@
 	uniform = /obj/item/clothing/under/hl13/rank/combine/civil_protection_commander
 	suit = /obj/item/clothing/suit/armor/hl13/combine/civil_protection_vest/commando
 	head = /obj/item/clothing/head/helmet/hl13/combine/helmet/civil_protection
-	ears = /obj/item/radio/headset/heads/hos/alt
+	ears = /obj/item/radio/headset/heads/rank_lead
 	gloves = /obj/item/clothing/gloves/hl13/cp_gloves
 	shoes = /obj/item/clothing/shoes/hl13/cp_boots
 	mask = /obj/item/clothing/mask/gas/hl13/combine/commando

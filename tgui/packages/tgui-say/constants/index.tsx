@@ -31,12 +31,12 @@ export const RADIO_PREFIXES = {
     label: '0101',
   },
   ':c ': {
-    id: 'command',
-    label: 'Cmd',
+    id: 'civilprotection',
+    label: 'CP',
   },
   ':e ': {
-    id: 'engi',
-    label: 'Engi',
+    id: 'engicore',
+    label: 'EngiC',
   },
   ':m ': {
     id: 'medical',

@@ -36,6 +36,7 @@
 	id_trim = /datum/id_trim/job/cmb_worker
 	jobtype = /datum/job/cmb_worker
 	uniform = /obj/item/clothing/under/hl13/rank/cwu
+	ears = /obj/item/radio/headset/cmb_engineer
 	shoes = /obj/item/clothing/shoes/hl13/work_boots
 	mask = /obj/item/clothing/mask/gas/hl13/combine/combine_worker
 	belt = /obj/item/storage/belt/hl13/tools/full
