@@ -13,6 +13,9 @@
 /obj/structure/chair/sofa/hl13/trainseat/lefteast,
 /turf/open/floor/city_floor/train_floor,
 /area/shuttle/escape)
+"d" = (
+/turf/closed/train_wall_west,
+/area/shuttle/escape)
 "f" = (
 /obj/structure/window/train/west,
 /obj/structure/chair/sofa/hl13/trainseat/righteast,
@@ -23,13 +26,16 @@
 /obj/structure/chair/sofa/hl13/trainseat/mideast,
 /turf/open/floor/city_floor/train_floor,
 /area/shuttle/escape)
+"h" = (
+/turf/closed/train_wall_east,
+/area/shuttle/escape)
 "k" = (
 /obj/machinery/door/window/hl13/train/east,
 /turf/open/floor/city_floor/train_floor,
 /area/shuttle/escape)
 "l" = (
-/obj/machinery/power/shuttle_engine/propulsion,
-/turf/closed/wall/hl13/train_wall_front,
+/obj/structure/mineral_door/material_door/metal_door/north,
+/turf/open/floor/city_floor/train_carpet,
 /area/shuttle/escape)
 "m" = (
 /obj/structure/window/train/east,
@@ -56,11 +62,16 @@
 /turf/open/floor/city_floor/train_floor,
 /area/shuttle/escape)
 "A" = (
-/obj/machinery/door/window/hl13/train/west,
-/obj/docking_port/mobile/emergency{
-	name = "City13 emergency train"
+/obj/machinery/light/floor{
+	active_power_usage = 0;
+	idle_power_usage = 0;
+	use_power = 0
 	},
-/turf/open/floor/city_floor/train_floor,
+/obj/structure/window/train/west,
+/obj/structure/window/train/east,
+/turf/open/floor/catwalk_floor/iron{
+	planetary_atmos = 1
+	},
 /area/shuttle/escape)
 "B" = (
 /obj/structure/window/train/west,
@@ -76,22 +87,28 @@
 /turf/open/floor/city_floor/train_carpet,
 /area/shuttle/escape)
 "F" = (
-/obj/machinery/power/shuttle_engine/heater,
-/turf/closed/wall/hl13/train_wall_front,
+/obj/structure/window/train/west,
+/obj/structure/window/train/east,
+/turf/open/floor/catwalk_floor/iron{
+	planetary_atmos = 1
+	},
 /area/shuttle/escape)
 "M" = (
-/obj/structure/window/train/west,
-/obj/machinery/power/shuttle_engine/heater,
-/turf/closed/wall/hl13/train_wall_front,
+/obj/machinery/door/window/hl13/train/west,
+/obj/docking_port/mobile/emergency/hl13/train,
+/turf/open/floor/city_floor/train_floor,
+/area/shuttle/escape)
+"N" = (
+/turf/open/space/basic,
 /area/shuttle/escape)
 "O" = (
 /obj/structure/window/train/east,
 /obj/structure/chair/sofa/hl13/trainseat/rightwest,
 /turf/open/floor/city_floor/train_floor,
 /area/shuttle/escape)
-"U" = (
-/obj/machinery/computer/emergency_shuttle,
-/turf/open/floor/city_floor/train_carpet,
+"Y" = (
+/obj/structure/window/train/west,
+/turf/closed/train_wall_west,
 /area/shuttle/escape)
 
 (1,1,1) = {"
@@ -102,63 +119,48 @@ c
 g
 f
 s
-A
-s
-c
-g
-B
-s
-C
-n
-n
-n
-s
-c
-g
-f
-s
-z
-s
-c
-g
-B
-s
-C
-n
-n
-n
-s
-c
-g
-f
-s
-z
-s
-c
-g
-B
-s
 M
-l
+s
+c
+g
+B
+s
+Y
+N
+N
+d
+s
+c
+g
+f
+s
+z
+s
+c
+g
+B
+s
+Y
+N
+N
+d
+s
+c
+g
+f
+s
+z
+s
+c
+g
+B
+s
+C
+n
 "}
 (2,1,1) = {"
 n
 n
-U
-D
-y
-D
-D
-y
-D
-D
-y
-D
-D
-n
-y
-D
-n
 D
 D
 y
@@ -170,23 +172,38 @@ D
 y
 D
 D
-n
-y
-D
-n
-D
-D
-y
-D
-D
-y
-D
-D
-y
-D
-D
+l
+A
 F
 l
+D
+D
+y
+D
+D
+y
+D
+D
+y
+D
+D
+l
+A
+F
+l
+D
+D
+y
+D
+D
+y
+D
+D
+y
+D
+D
+n
+n
 "}
 (3,1,1) = {"
 n
@@ -202,10 +219,25 @@ m
 b
 O
 a
-n
-n
-n
-n
+h
+N
+N
+h
+a
+m
+b
+O
+a
+k
+a
+m
+b
+O
+a
+h
+N
+N
+h
 a
 m
 b
@@ -219,19 +251,4 @@ O
 a
 n
 n
-n
-n
-a
-m
-b
-O
-a
-k
-a
-m
-b
-O
-a
-F
-l
 "}

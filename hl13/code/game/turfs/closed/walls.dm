@@ -101,5 +101,16 @@
 	smoothing_groups = SMOOTH_GROUP_CLOSED_TURFS + SMOOTH_GROUP_TRAIN_WALLS
 	canSmoothWith = SMOOTH_GROUP_TRAIN_WALLS
 
+/turf/closed/train_wall_west
+	name = "train wall"
+	desc = "They're always departing but they never arrive."
+	icon = 'hl13/icons/turf/train.dmi'
+	base_icon_state = "trainwallw"
+	icon_state = "trainwallw"
 
-
+/turf/closed/train_wall_east
+	name = "train wall"
+	desc = "They're always departing but they never arrive."
+	icon = 'hl13/icons/turf/train.dmi'
+	base_icon_state = "trainwalle"
+	icon_state = "trainwalle"
