@@ -41,7 +41,7 @@
 
 	var/turf/location = gone.loc
 	if(istype(location, /turf/open/space) && !istype(location, src.type))//they got forced out of transit area into default space tiles
-		dump_in_space(gone) //launch them into game space, away from transitspace
+		qdel(gone) //qdeling atom till I actually make the wasteland
 
 ///Get rid of all our contents, called when our reservation is released (which in our case means the shuttle arrived)
 /turf/open/space/transit/proc/launch_contents(datum/turf_reservation/reservation)

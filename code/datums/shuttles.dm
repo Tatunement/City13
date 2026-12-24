@@ -816,4 +816,8 @@
 	suffix = "city13takyon"
 	name = "arrival train (city13takyon)"
 
+/datum/map_template/shuttle/emergency/city13takyon
+	suffix = "city13takyon"
+	name = "exit train (city13takyon)"
+
 #undef EMAG_LOCKED_SHUTTLE_COST

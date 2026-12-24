@@ -63,12 +63,13 @@
 	trim_state = "assigned"
 	department_color = COLOR_ADMINISTRATION_RED
 	sechud_icon_state = SECHUD_HL13_CITY_ADMINISTRATOR
-	minimal_access = list(ACCESS_RATION_SERVICE)
+	minimal_access = list(ACCESS_COMMAND)
 	extra_access = list(
-		ACCESS_RATION_SERVICE,
+		ACCESS_COMMAND,
 		)
 	template_access = list(
 		ACCESS_RATION_SERVICE,
+		ACCESS_COMMAND,
 		)
 	job = /datum/job/city_administrator
 
