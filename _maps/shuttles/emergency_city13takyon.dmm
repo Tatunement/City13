@@ -1,0 +1,237 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"a" = (
+/obj/structure/window/train/east,
+/turf/open/floor/city_floor/train_floor,
+/area/shuttle/escape)
+"b" = (
+/obj/structure/window/train/east,
+/obj/structure/chair/sofa/hl13/trainseat/midwest,
+/turf/open/floor/city_floor/train_floor,
+/area/shuttle/escape)
+"c" = (
+/obj/structure/window/train/west,
+/obj/structure/chair/sofa/hl13/trainseat/lefteast,
+/turf/open/floor/city_floor/train_floor,
+/area/shuttle/escape)
+"f" = (
+/obj/structure/window/train/west,
+/obj/structure/chair/sofa/hl13/trainseat/righteast,
+/turf/open/floor/city_floor/train_floor,
+/area/shuttle/escape)
+"g" = (
+/obj/structure/window/train/west,
+/obj/structure/chair/sofa/hl13/trainseat/mideast,
+/turf/open/floor/city_floor/train_floor,
+/area/shuttle/escape)
+"k" = (
+/obj/machinery/door/window/hl13/train/east,
+/turf/open/floor/city_floor/train_floor,
+/area/shuttle/escape)
+"l" = (
+/obj/machinery/power/shuttle_engine/propulsion,
+/turf/closed/wall/hl13/train_wall_front,
+/area/shuttle/escape)
+"m" = (
+/obj/structure/window/train/east,
+/obj/structure/chair/sofa/hl13/trainseat/leftwest,
+/turf/open/floor/city_floor/train_floor,
+/area/shuttle/escape)
+"n" = (
+/turf/closed/wall/hl13/train_wall_front,
+/area/shuttle/escape)
+"s" = (
+/obj/structure/window/train/west,
+/turf/open/floor/city_floor/train_floor,
+/area/shuttle/escape)
+"y" = (
+/obj/machinery/light/floor{
+	active_power_usage = 0;
+	idle_power_usage = 0;
+	use_power = 0
+	},
+/turf/open/floor/city_floor/train_carpet,
+/area/shuttle/escape)
+"z" = (
+/obj/machinery/door/window/hl13/train/west,
+/turf/open/floor/city_floor/train_floor,
+/area/shuttle/escape)
+"A" = (
+/obj/machinery/door/window/hl13/train/west,
+/obj/docking_port/mobile/emergency{
+	name = "City13 emergency train"
+	},
+/turf/open/floor/city_floor/train_floor,
+/area/shuttle/escape)
+"B" = (
+/obj/structure/window/train/west,
+/obj/structure/window/train/west,
+/obj/structure/chair/sofa/hl13/trainseat/righteast,
+/turf/open/floor/city_floor/train_floor,
+/area/shuttle/escape)
+"C" = (
+/obj/structure/window/train/west,
+/turf/closed/wall/hl13/train_wall_front,
+/area/shuttle/escape)
+"D" = (
+/turf/open/floor/city_floor/train_carpet,
+/area/shuttle/escape)
+"F" = (
+/obj/machinery/power/shuttle_engine/heater,
+/turf/closed/wall/hl13/train_wall_front,
+/area/shuttle/escape)
+"M" = (
+/obj/structure/window/train/west,
+/obj/machinery/power/shuttle_engine/heater,
+/turf/closed/wall/hl13/train_wall_front,
+/area/shuttle/escape)
+"O" = (
+/obj/structure/window/train/east,
+/obj/structure/chair/sofa/hl13/trainseat/rightwest,
+/turf/open/floor/city_floor/train_floor,
+/area/shuttle/escape)
+"U" = (
+/obj/machinery/computer/emergency_shuttle,
+/turf/open/floor/city_floor/train_carpet,
+/area/shuttle/escape)
+
+(1,1,1) = {"
+n
+n
+s
+c
+g
+f
+s
+A
+s
+c
+g
+B
+s
+C
+n
+n
+n
+s
+c
+g
+f
+s
+z
+s
+c
+g
+B
+s
+C
+n
+n
+n
+s
+c
+g
+f
+s
+z
+s
+c
+g
+B
+s
+M
+l
+"}
+(2,1,1) = {"
+n
+n
+U
+D
+y
+D
+D
+y
+D
+D
+y
+D
+D
+n
+y
+D
+n
+D
+D
+y
+D
+D
+y
+D
+D
+y
+D
+D
+n
+y
+D
+n
+D
+D
+y
+D
+D
+y
+D
+D
+y
+D
+D
+F
+l
+"}
+(3,1,1) = {"
+n
+n
+a
+m
+b
+O
+a
+k
+a
+m
+b
+O
+a
+n
+n
+n
+n
+a
+m
+b
+O
+a
+k
+a
+m
+b
+O
+a
+n
+n
+n
+n
+a
+m
+b
+O
+a
+k
+a
+m
+b
+O
+a
+F
+l
+"}

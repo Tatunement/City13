@@ -34,7 +34,7 @@
 		"cargo" = "cargo_box",
 		"ferry" = "ferry_fancy",
 		"whiteship" = "whiteship_meta",
-		"emergency" = "emergency_meta")
+		"emergency" = "emergency_city13takyon")
 
 	/// Dictionary of job sub-typepath to template changes dictionary
 	var/job_changes = list()

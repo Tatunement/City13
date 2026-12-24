@@ -4,7 +4,7 @@
 	"map_path": "map_files/City13Taky",
 	"map_file": "City13Takyon.dmm",
 	"day_night_controller": "/datum/day_night_controller/city13",
-	"shuttles": {},
+	"shuttles": { "emergency": "emergency_city13takyon"},
 	"planetary": 1,
 	"traits": [
 		{
