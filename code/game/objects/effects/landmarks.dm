@@ -215,19 +215,19 @@ INITIALIZE_IMMEDIATE(/obj/effect/landmark)
 
 //hl13 job spawns
 /obj/effect/landmark/start/hl13/civil_protection
-	name = "Civil Protection"
+	name = "Civil Protection officer"
 	icon_state = "Civil Protection"
 
 /obj/effect/landmark/start/hl13/citizen
 	name = "Citizen"
 	icon_state = "Citizen"
 
-/obj/effect/landmark/start/hl13/civil_protection_commander
-	name = "Civil Protection Commander"
+/obj/effect/landmark/start/hl13/civil_rank_leader
+	name = "Civil Rank Leader"
 	icon_state = "Civil Protection Commander"
 
 /obj/effect/landmark/start/hl13/cwu_member
-	name = "CWU Member"
+	name = "Combine Worker"
 	icon_state = "CWU Member"
 
 /obj/effect/landmark/start/hl13/cwu_medic
@@ -235,7 +235,7 @@ INITIALIZE_IMMEDIATE(/obj/effect/landmark)
 	icon_state = "CWU Medic"
 
 /obj/effect/landmark/start/hl13/cwu_director
-	name = "CWU Director"
+	name = "Combine Chief Engineer"
 	icon_state = "CWU Director"
 
 /obj/effect/landmark/start/hl13/city_administrator
