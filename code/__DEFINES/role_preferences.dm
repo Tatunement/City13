@@ -8,6 +8,9 @@
 //then you MUST update the database!
 
 // Roundstart roles
+//hl13 start
+#define ROLE_SCI "Black Mesa Scientist"
+//hl13 end
 #define ROLE_BROTHER "Blood Brother"
 #define ROLE_CHANGELING "Changeling"
 #define ROLE_CULTIST "Cultist"
@@ -107,6 +110,7 @@ GLOBAL_LIST_INIT(special_roles, list(
 	// Roundstart
 	ROLE_BROTHER = 0,
 	ROLE_CHANGELING = 0,
+	ROLE_SCI = 0,
 	ROLE_CLOWN_OPERATIVE = 14,
 	ROLE_CULTIST = 14,
 	ROLE_HERETIC = 0,

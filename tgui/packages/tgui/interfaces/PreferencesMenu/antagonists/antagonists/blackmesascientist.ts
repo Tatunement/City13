@@ -1,9 +1,9 @@
 import { Antagonist, Category } from '../base';
 import { multiline } from 'common/string';
 
-const Abductor: Antagonist = {
+const blackmesascientist: Antagonist = {
   key: 'abductor',
-  name: 'Abductor',
+  name: 'Black Mesa Scientist',
   description: [
     multiline`
       Abductors are technologically advanced alien society set on cataloging
@@ -21,4 +21,4 @@ const Abductor: Antagonist = {
   category: Category.Midround,
 };
 
-export default Abductor;
+export default blackmesascientist;
