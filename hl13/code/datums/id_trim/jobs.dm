@@ -5,12 +5,15 @@
 	sechud_icon_state = SECHUD_HL13_CITIZEN
 	minimal_access = list(
 		ACCESS_RATION_STANDARD,
+		ACCESS_CITIZEN,
 		)
 	extra_access = list(
 		ACCESS_RATION_STANDARD,
+		ACCESS_CITIZEN,
 		)
 	template_access = list(
 		ACCESS_RATION_STANDARD,
+		ACCESS_CITIZEN,
 		)
 	job = /datum/job/citizen
 
@@ -21,14 +24,17 @@
 	sechud_icon_state = SECHUD_HL13_CIVIL_PROTECTION
 	minimal_access = list(
 		ACCESS_RATION_PRIORITY,
+		ACCESS_CITIZEN,
 		ACCESS_CIVIL_PROTECTION,
 		)
 	extra_access = list(
 		ACCESS_RATION_PRIORITY,
+		ACCESS_CITIZEN,
 		ACCESS_CIVIL_PROTECTION,
 		)
 	template_access = list(
 		ACCESS_RATION_PRIORITY,
+		ACCESS_CITIZEN,
 		ACCESS_CIVIL_PROTECTION,
 		)
 	job = /datum/job/civil_protection
@@ -40,15 +46,21 @@
 	sechud_icon_state = SECHUD_HL13_CIVIL_PROTECTION_COMMANDER
 	minimal_access = list(
 		ACCESS_RATION_SERVICE,
+		ACCESS_CITIZEN,
 		ACCESS_CIVIL_PROTECTION,
+		ACCESS_CIVIL_LEADER,
 		)
 	extra_access = list(
 		ACCESS_RATION_SERVICE,
+		ACCESS_CITIZEN,
 		ACCESS_CIVIL_PROTECTION,
+		ACCESS_CIVIL_LEADER,
 		)
 	template_access = list(
 		ACCESS_RATION_SERVICE,
+		ACCESS_CITIZEN,
 		ACCESS_CIVIL_PROTECTION,
+		ACCESS_CIVIL_LEADER,
 		)
 	job = /datum/job/civil_rank_leader
 
@@ -63,13 +75,17 @@
 	trim_state = "assigned"
 	department_color = COLOR_ADMINISTRATION_RED
 	sechud_icon_state = SECHUD_HL13_CITY_ADMINISTRATOR
-	minimal_access = list(ACCESS_COMMAND)
+	minimal_access = list(ACCESS_COMMAND,ACCESS_CIV_ENGINEER,ACCESS_CITIZEN,ACCESS_CIVIL_LEADER,ACCESS_CIVIL_PROTECTION)
 	extra_access = list(
 		ACCESS_COMMAND,
 		)
 	template_access = list(
 		ACCESS_RATION_SERVICE,
 		ACCESS_COMMAND,
+		ACCESS_CIV_ENGINEER,
+		ACCESS_CITIZEN,
+		ACCESS_CIVIL_PROTECTION,
+		ACCESS_CIVIL_LEADER,
 		)
 	job = /datum/job/city_administrator
 
@@ -78,12 +94,14 @@
 	trim_state = "assigned"
 	department_color = COLOR_BEIGE
 	sechud_icon_state = SECHUD_HL13_CITIZEN
-	minimal_access = list(ACCESS_RATION_PRIORITY)
+	minimal_access = list(ACCESS_RATION_PRIORITY,ACCESS_CIV_ENGINEER,ACCESS_CITIZEN)
 	extra_access = list(
 		ACCESS_RATION_PRIORITY,
 		)
 	template_access = list(
 		ACCESS_RATION_PRIORITY,
+		ACCESS_CITIZEN,
+		ACCESS_CIV_ENGINEER,
 		)
 	job = /datum/job/cmb_worker
 
@@ -92,11 +110,15 @@
 	trim_state = "assigned"
 	department_color = COLOR_BEIGE
 	sechud_icon_state = SECHUD_HL13_CITIZEN
-	minimal_access = list(ACCESS_RATION_PRIORITY)
+	minimal_access = list(ACCESS_RATION_PRIORITY,ACCESS_CIV_ENGINEER,ACCESS_CITIZEN)
 	extra_access = list(
 		ACCESS_RATION_SERVICE,
+		ACCESS_CITIZEN,
+		ACCESS_CIV_ENGINEER,
 		)
 	template_access = list(
 		ACCESS_RATION_SERVICE,
+		ACCESS_CITIZEN,
+		ACCESS_CIV_ENGINEER,
 		)
 	job = /datum/job/cmb_cheif_engineer

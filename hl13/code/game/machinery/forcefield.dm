@@ -39,7 +39,7 @@
 
 /obj/machinery/power/shieldwallgen/hl13/combine/interact(mob/user)
 	if(isliving(user))
-		var/mob/living/card_carrier = user
+		var/mob/living/carbon/card_carrier = user
 		var/obj/item/card/id/id = card_carrier.get_idcard()
 		if(!check_access_list(id.GetAccess()))
 			visible_message(span_danger("You do not have access to the [src.name]."))
@@ -85,9 +85,9 @@
 /obj/machinery/shieldwall/hl13/combine/CanAllowThrough(atom/movable/mover, border_dir)
 	. = ..()
 	if(isliving(mover))
-		var/mob/living/liver = mover
+		var/mob/living/carbon/liver = mover
 		var/obj/item/card/id/id = liver.get_idcard()
-		if(check_access_list(id.GetAccess()))
+		if(check_access_list(id.GetAccess()) || liver.handcuffed)
 			return TRUE
 		else
 			return FALSE

@@ -60,6 +60,7 @@
 	backpack = /obj/item/storage/backpack/security
 	satchel = /obj/item/storage/backpack/satchel/sec
 	duffelbag = /obj/item/storage/backpack/duffelbag/sec
+	suit_store = /obj/item/gun/ballistic/automatic/hl13/mp7
 
 	box = /obj/item/storage/box/survival/security
 	chameleon_extras = list(

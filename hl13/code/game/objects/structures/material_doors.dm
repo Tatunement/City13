@@ -39,6 +39,17 @@
 	openSound = 'hl13/sound/door/default_move.ogg'
 	closeSound = 'hl13/sound/door/default_stop.ogg'
 
+
+/obj/structure/mineral_door/material_door/metal_door/TryToSwitchState(atom/user)
+	if(isliving(user))
+		var/mob/living/card_carrier = user
+		var/obj/item/card/id/id = card_carrier.get_idcard()
+		if(!check_access_list(id.GetAccess()))
+			playsound(src,'hl13/sound/door/door_locked2.ogg',50,TRUE)
+			to_chat(user,span_danger("You do not have access to the [src.name]."))
+			return
+	. = ..()
+
 /obj/structure/mineral_door/material_door/metal_door/north
 	icon_state = "metaldoor"
 

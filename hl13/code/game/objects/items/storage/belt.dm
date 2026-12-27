@@ -18,7 +18,7 @@
 	atom_storage.max_specific_storage = WEIGHT_CLASS_NORMAL
 	atom_storage.set_holdable(list(
 		/obj/item/modular_computer/combine_pda,
-		/obj/item/melee/baton/security/hl13,
+		/obj/item/melee/baton,
 		/obj/item/gun/ballistic/automatic/hl13/usp,
 		/obj/item/ammo_box/magazine/hl13/hl9mm,
 		)) //todo:Set a whitelist of items that can be holded and add relative sprites
@@ -27,7 +27,7 @@
 /obj/item/storage/belt/hl13/cp_belt/full/PopulateContents()
 	var/static/items_inside = list(
 		/obj/item/modular_computer/combine_pda=1,
-		/obj/item/melee/baton/security/hl13=1,
+		/obj/item/melee/baton/security=1,
 		/obj/item/gun/ballistic/automatic/hl13/usp=1,
 		/obj/item/ammo_box/magazine/hl13/hl9mm=2,
 		)

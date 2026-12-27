@@ -45,7 +45,7 @@
 /obj/machinery/hl13/medical_charger/attack_hand(mob/living/user, list/modifiers)
 	. = ..()
 	if(!in_use)
-		if(!crushed_grub)
+		if(!crushed_grub && vial)
 			vial = FALSE
 			icon_state = "medkit"
 			new /obj/item/hl13/grub_vial(src.loc)
